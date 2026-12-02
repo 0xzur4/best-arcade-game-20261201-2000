@@ -26,6 +26,7 @@ node serve.ts
 - **Combo:** each kill inside 2.5 s raises the multiplier, up to x8; taking a hit resets it.
 - **Win:** clear wave 10 to win the sector, then keep flying endless. Lose all 3 lives
   and the ship goes down.
+- **Extra life:** every 10,000 points grants +1 life, up to 5.
 - Space or click starts, P pauses, R restarts, M toggles sound.
 
 ## Layout
